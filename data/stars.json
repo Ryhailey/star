@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Sirius",
+    "constellation": "Canis Major",
+    "rightAscension": 101.287083,
+    "declination": -16.716111,
+    "magnitude": -1.46,
+    "distance": 8.6,
+    "spectralType": "A1V",
+    "otherNames": ["Alpha Canis Majoris", "Dog Star"]
+  },
+  {
+    "name": "Canopus",
+    "constellation": "Carina",
+    "rightAscension": 95.987917,
+    "declination": -52.695833,
+    "magnitude": -0.74,
+    "distance": 310,
+    "spectralType": "A9II",
+    "otherNames": ["Alpha Carinae"]
+  },
+  {
+    "name": "Alpha Centauri",
+    "constellation": "Centaurus",
+    "rightAscension": 219.902083,
+    "declination": -60.833889,
+    "magnitude": -0.27,
+    "distance": 4.37,
+    "spectralType": "G2V + K1V",
+    "otherNames": ["Rigil Kentaurus", "Toliman"]
+  },
+  {
+    "name": "Arcturus",
+    "constellation": "Boötes",
+    "rightAscension": 213.915417,
+    "declination": 19.1825,
+    "magnitude": -0.05,
+    "distance": 36.7,
+    "spectralType": "K1.5III",
+    "otherNames": ["Alpha Boötis"]
+  },
+  {
+    "name": "Vega",
+    "constellation": "Lyra",
+    "rightAscension": 279.234583,
+    "declination": 38.783611,
+    "magnitude": 0.03,
+    "distance": 25,
+    "spectralType": "A0V",
+    "otherNames": ["Alpha Lyrae"]
+  },
+  {
+    "name": "Capella",
+    "constellation": "Auriga",
+    "rightAscension": 79.1725,
+    "declination": 45.997778,
+    "magnitude": 0.08,
+    "distance": 42.9,
+    "spectralType": "G8III + G0III",
+    "otherNames": ["Alpha Aurigae"]
+  },
+  {
+    "name": "Rigel",
+    "constellation": "Orion",
+    "rightAscension": 78.634583,
+    "declination": -8.201667,
+    "magnitude": 0.13,
+    "distance": 863,
+    "spectralType": "B8Ia",
+    "otherNames": ["Beta Orionis"]
+  },
+  {
+    "name": "Procyon",
+    "constellation": "Canis Minor",
+    "rightAscension": 114.825417,
+    "declination": 5.225,
+    "magnitude": 0.34,
+    "distance": 11.5,
+    "spectralType": "F5IV-V",
+    "otherNames": ["Alpha Canis Minoris"]
+  },
+  {
+    "name": "Achernar",
+    "constellation": "Eridanus",
+    "rightAscension": 24.42875,
+    "declination": -57.236667,
+    "magnitude": 0.46,
+    "distance": 139,
+    "spectralType": "B6Vep",
+    "otherNames": ["Alpha Eridani"]
+  },
+  {
+    "name": "Betelgeuse",
+    "constellation": "Orion",
+    "rightAscension": 88.792917,
+    "declination": 7.406944,
+    "magnitude": 0.5,
+    "distance": 548,
+    "spectralType": "M1-2Ia-Iab",
+    "otherNames": ["Alpha Orionis"]
+  },
+  {
+    "name": "Hadar",
+    "constellation": "Centaurus",
+    "rightAscension": 210.955833,
+    "declination": -60.373056,
+    "magnitude": 0.61,
+    "distance": 390,
+    "spectralType": "B1III",
+    "otherNames": ["Beta Centauri"]
+  },
+  {
+    "name": "Altair",
+    "constellation": "Aquila",
+    "rightAscension": 297.695833,
+    "declination": 8.868333,
+    "magnitude": 0.77,
+    "distance": 16.7,
+    "spectralType": "A7V",
+    "otherNames": ["Alpha Aquilae"]
+  },
+  {
+    "name": "Aldebaran",
+    "constellation": "Taurus",
+    "rightAscension": 68.98,
+    "declination": 16.509167,
+    "magnitude": 0.85,
+    "distance": 65,
+    "spectralType": "K5III",
+    "otherNames": ["Alpha Tauri"]
+  },
+  {
+    "name": "Spica",
+    "constellation": "Virgo",
+    "rightAscension": 201.298333,
+    "declination": -11.161389,
+    "magnitude": 0.97,
+    "distance": 250,
+    "spectralType": "B1III-IV",
+    "otherNames": ["Alpha Virginis"]
+  },
+  {
+    "name": "Antares",
+    "constellation": "Scorpius",
+    "rightAscension": 247.35,
+    "declination": -26.432,
+    "magnitude": 1.06,
+    "distance": 554,
+    "spectralType": "M1.5Iab-Ib",
+    "otherNames": ["Alpha Scorpii"]
+  },
+  {
+    "name": "Pollux",
+    "constellation": "Gemini",
+    "rightAscension": 116.329167,
+    "declination": 28.026111,
+    "magnitude": 1.14,
+    "distance": 33.7,
+    "spectralType": "K0III",
+    "otherNames": ["Beta Geminorum"]
+  },
+  {
+    "name": "Fomalhaut",
+    "constellation": "Piscis Austrinus",
+    "rightAscension": 344.4125,
+    "declination": -29.622222,
+    "magnitude": 1.16,
+    "distance": 25.1,
+    "spectralType": "A3V",
+    "otherNames": ["Alpha Piscis Austrini"]
+  },
+  {
+    "name": "Deneb",
+    "constellation": "Cygnus",
+    "rightAscension": 310.357917,
+    "declination": 45.280278,
+    "magnitude": 1.25,
+    "distance": 2615,
+    "spectralType": "A2Ia",
+    "otherNames": ["Alpha Cygni"]
+  },
+  {
+    "name": "Mimosa",
+    "constellation": "Crux",
+    "rightAscension": 191.930417,
+    "declination": -59.688611,
+    "magnitude": 1.25,
+    "distance": 351,
+    "spectralType": "B0.5III",
+    "otherNames": ["Beta Crucis"]
+  },
+  {
+    "name": "Regulus",
+    "constellation": "Leo",
+    "rightAscension": 152.093333,
+    "declination": 11.967222,
+    "magnitude": 1.35,
+    "distance": 79,
+    "spectralType": "B8IVn",
+    "otherNames": ["Alpha Leonis"]
+  },
+  {
+    "name": "Adhara",
+    "constellation": "Canis Major",
+    "rightAscension": 104.656667,
+    "declination": -28.971944,
+    "magnitude": 1.5,
+    "distance": 430,
+    "spectralType": "B2II",
+    "otherNames": ["Epsilon Canis Majoris"]
+  },
+  {
+    "name": "Shaula",
+    "constellation": "Scorpius",
+    "rightAscension": 263.402083,
+    "declination": -37.103611,
+    "magnitude": 1.62,
+    "distance": 570,
+    "spectralType": "B2IV-V",
+    "otherNames": ["Lambda Scorpii"]
+  },
+  {
+    "name": "Castor",
+    "constellation": "Gemini",
+    "rightAscension": 113.649583,
+    "declination": 31.888333,
+    "magnitude": 1.58,
+    "distance": 51.6,
+    "spectralType": "A1V + A2V",
+    "otherNames": ["Alpha Geminorum"]
+  },
+  {
+    "name": "Gacrux",
+    "constellation": "Crux",
+    "rightAscension": 187.792917,
+    "declination": -57.113056,
+    "magnitude": 1.63,
+    "distance": 88.6,
+    "spectralType": "M3.5III",
+    "otherNames": ["Gamma Crucis"]
+  },
+  {
+    "name": "Bellatrix",
+    "constellation": "Orion",
+    "rightAscension": 81.282917,
+    "declination": 6.349722,
+    "magnitude": 1.64,
+    "distance": 244,
+    "spectralType": "B2III",
+    "otherNames": ["Gamma Orionis"]
+  },
+  {
+    "name": "Elnath",
+    "constellation": "Taurus",
+    "rightAscension": 81.572917,
+    "declination": 28.6075,
+    "magnitude": 1.65,
+    "distance": 131,
+    "spectralType": "B7III",
+    "otherNames": ["Beta Tauri"]
+  },
+  {
+    "name": "Miaplacidus",
+    "constellation": "Carina",
+    "rightAscension": 138.299583,
+    "declination": -69.717222,
+    "magnitude": 1.68,
+    "distance": 113,
+    "spectralType": "A2IV",
+    "otherNames": ["Beta Carinae"]
+  },
+  {
+    "name": "Alnilam",
+    "constellation": "Orion",
+    "rightAscension": 84.053333,
+    "declination": -1.201944,
+    "magnitude": 1.69,
+    "distance": 2000,
+    "spectralType": "B0Ia",
+    "otherNames": ["Epsilon Orionis"]
+  },
+  {
+    "name": "Alnair",
+    "constellation": "Grus",
+    "rightAscension": 332.057917,
+    "declination": -46.960833,
+    "magnitude": 1.73,
+    "distance": 101,
+    "spectralType": "B7IV",
+    "otherNames": ["Alpha Gruis"]
+  },
+  {
+    "name": "Alioth",
+    "constellation": "Ursa Major",
+    "rightAscension": 193.507083,
+    "declination": 55.959722,
+    "magnitude": 1.76,
+    "distance": 81,
+    "spectralType": "A0pCr",
+    "otherNames": ["Epsilon Ursae Majoris"]
+  },
+  {
+    "name": "Alnitak",
+    "constellation": "Orion",
+    "rightAscension": 85.189583,
+    "declination": -1.942778,
+    "magnitude": 1.74,
+    "distance": 1260,
+    "spectralType": "O9.5Ib",
+    "otherNames": ["Zeta Orionis"]
+  },
+  {
+    "name": "Dubhe",
+    "constellation": "Ursa Major",
+    "rightAscension": 165.932083,
+    "declination": 61.750833,
+    "magnitude": 1.79,
+    "distance": 123,
+    "spectralType": "K0III",
+    "otherNames": ["Alpha Ursae Majoris"]
+  },
+  {
+    "name": "Mirfak",
+    "constellation": "Perseus",
+    "rightAscension": 51.080833,
+    "declination": 49.861111,
+    "magnitude": 1.79,
+    "distance": 555,
+    "spectralType": "F5Ib",
+    "otherNames": ["Alpha Persei"]
+  },
+  {
+    "name": "Wezen",
+    "constellation": "Canis Major",
+    "rightAscension": 107.097917,
+    "declination": -26.393056,
+    "magnitude": 1.83,
+    "distance": 1600,
+    "spectralType": "F8Ia",
+    "otherNames": ["Delta Canis Majoris"]
+  },
+  {
+    "name": "Sargas",
+    "constellation": "Scorpius",
+    "rightAscension": 264.32875,
+    "declination": -42.997778,
+    "magnitude": 1.86,
+    "distance": 270,
+    "spectralType": "F1II",
+    "otherNames": ["Theta Scorpii"]
+  },
+  {
+    "name": "Kaus Australis",
+    "constellation": "Sagittarius",
+    "rightAscension": 276.042917,
+    "declination": -34.384722,
+    "magnitude": 1.85,
+    "distance": 143,
+    "spectralType": "B9.5III",
+    "otherNames": ["Epsilon Sagittarii"]
+  },
+  {
+    "name": "Avior",
+    "constellation": "Carina",
+    "rightAscension": 125.62875,
+    "declination": -59.509444,
+    "magnitude": 1.86,
+    "distance": 630,
+    "spectralType": "K3III + B2V",
+    "otherNames": ["Epsilon Carinae"]
+  },
+  {
+    "name": "Menkalinan",
+    "constellation": "Auriga",
+    "rightAscension": 89.882083,
+    "declination": 44.947222,
+    "magnitude": 1.9,
+    "distance": 81,
+    "spectralType": "A2IV",
+    "otherNames": ["Beta Aurigae"]
+  },
+  {
+    "name": "Atria",
+    "constellation": "Triangulum Australe",
+    "rightAscension": 252.16625,
+    "declination": -69.027778,
+    "magnitude": 1.91,
+    "distance": 391,
+    "spectralType": "K2IIb",
+    "otherNames": ["Alpha Trianguli Australis"]
+  },
+  {
+    "name": "Alhena",
+    "constellation": "Gemini",
+    "rightAscension": 99.428125,
+    "declination": 16.399167,
+    "magnitude": 1.93,
+    "distance": 109,
+    "spectralType": "A0IV",
+    "otherNames": ["Gamma Geminorum"]
+  },
+  {
+    "name": "Peacock",
+    "constellation": "Pavo",
+    "rightAscension": 306.412083,
+    "declination": -56.734722,
+    "magnitude": 1.94,
+    "distance": 179,
+    "spectralType": "B2IV",
+    "otherNames": ["Alpha Pavonis"]
+  },
+  {
+    "name": "Mirzam",
+    "constellation": "Canis Major",
+    "rightAscension": 95.674167,
+    "declination": -17.955833,
+    "magnitude": 1.98,
+    "distance": 500,
+    "spectralType": "B1II-III",
+    "otherNames": ["Beta Canis Majoris"]
+  },
+  {
+    "name": "Alkaid",
+    "constellation": "Ursa Major",
+    "rightAscension": 206.885417,
+    "declination": 49.313333,
+    "magnitude": 1.86,
+    "distance": 104,
+    "spectralType": "B3V",
+    "otherNames": ["Eta Ursae Majoris"]
+  },
+  {
+    "name": "Diphda",
+    "constellation": "Cetus",
+    "rightAscension": 10.895833,
+    "declination": -17.986667,
+    "magnitude": 2.04,
+    "distance": 96,
+    "spectralType": "K0III",
+    "otherNames": ["Beta Ceti"]
+  },
+  {
+    "name": "Denebola",
+    "constellation": "Leo",
+    "rightAscension": 177.26625,
+    "declination": 14.572222,
+    "magnitude": 2.14,
+    "distance": 36.7,
+    "spectralType": "A3V",
+    "otherNames": ["Beta Leonis"]
+  },
+  {
+    "name": "Enif",
+    "constellation": "Pegasus",
+    "rightAscension": 326.04625,
+    "declination": 9.875,
+    "magnitude": 2.39,
+    "distance": 688,
+    "spectralType": "K2Ib",
+    "otherNames": ["Epsilon Pegasi"]
+  },
+  {
+    "name": "Algol",
+    "constellation": "Perseus",
+    "rightAscension": 47.042083,
+    "declination": 40.955556,
+    "magnitude": 2.12,
+    "distance": 93,
+    "spectralType": "B8V + K0IV",
+    "otherNames": ["Beta Persei"]
+  },
+  {
+    "name": "Alpheratz",
+    "constellation": "Andromeda",
+    "rightAscension": 2.096667,
+    "declination": 29.090556,
+    "magnitude": 2.06,
+    "distance": 97,
+    "spectralType": "B9IV",
+    "otherNames": ["Alpha Andromedae", "Sirrah"]
+  },
+  {
+    "name": "Mizar",
+    "constellation": "Ursa Major",
+    "rightAscension": 200.98125,
+    "declination": 54.925,
+    "magnitude": 2.23,
+    "distance": 86,
+    "spectralType": "A2V",
+    "otherNames": ["Zeta Ursae Majoris"]
+  },
+  {
+    "name": "Eltanin",
+    "constellation": "Draco",
+    "rightAscension": 269.15125,
+    "declination": 51.488889,
+    "magnitude": 2.23,
+    "distance": 154,
+    "spectralType": "K5III",
+    "otherNames": ["Gamma Draconis"]
+  },
+  {
+    "name": "Kochab",
+    "constellation": "Ursa Minor",
+    "rightAscension": 222.67625,
+    "declination": 74.155556,
+    "magnitude": 2.08,
+    "distance": 131,
+    "spectralType": "K4III",
+    "otherNames": ["Beta Ursae Minoris"]
+  },
+  {
+    "name": "Rasalhague",
+    "constellation": "Ophiuchus",
+    "rightAscension": 263.733333,
+    "declination": 12.560833,
+    "magnitude": 2.07,
+    "distance": 48.6,
+    "spectralType": "A5III",
+    "otherNames": ["Alpha Ophiuchi"]
+  },
+  {
+    "name": "Sabik",
+    "constellation": "Ophiuchus",
+    "rightAscension": 257.595833,
+    "declination": -15.725,
+    "magnitude": 2.43,
+    "distance": 85.4,
+    "spectralType": "A1IV",
+    "otherNames": ["Eta Ophiuchi"]
+  },
+  {
+    "name": "Shedir",
+    "constellation": "Cassiopeia",
+    "rightAscension": 10.1275,
+    "declination": 56.537222,
+    "magnitude": 2.24,
+    "distance": 228,
+    "spectralType": "K0IIIa",
+    "otherNames": ["Alpha Cassiopeiae"]
+  }
+]

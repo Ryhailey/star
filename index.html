@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Sky Navigator</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="title-block">
+      <h1>Real Sky Navigator</h1>
+      <p>Explore bright stars plotted from real astronomical data.</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="map-panel" aria-labelledby="mapHeading">
+      <div class="panel-header">
+        <h2 id="mapHeading">Interactive Star Map</h2>
+        <p>Pan, zoom, and filter to reveal some of the sky's most luminous stars.</p>
+      </div>
+
+      <div class="map-controls">
+        <div class="control-group">
+          <label for="magnitudeRange">Magnitude limit <span id="magnitudeValue" class="value">2.5</span></label>
+          <input id="magnitudeRange" type="range" min="-1.5" max="6" step="0.1" value="2.5" aria-describedby="magnitudeHelp">
+          <small id="magnitudeHelp">Only stars brighter than the limit will be drawn.</small>
+        </div>
+
+        <form id="searchForm" class="control-group" autocomplete="off">
+          <label for="searchInput">Find a star</label>
+          <div class="search-row">
+            <input id="searchInput" name="query" type="text" placeholder="Sirius, Betelgeuse, Alpha Centauri..." list="starNames" aria-describedby="searchHint">
+            <button type="submit">Locate</button>
+          </div>
+          <datalist id="starNames"></datalist>
+          <small id="searchHint">Start typing to see suggestions, then press Enter or Locate.</small>
+          <p id="searchFeedback" class="feedback" aria-live="polite"></p>
+        </form>
+
+        <div class="control-row">
+          <button id="resetView" type="button">Reset view</button>
+          <span class="star-count"><span id="starCount">0</span> stars shown</span>
+        </div>
+      </div>
+
+      <div class="canvas-wrapper">
+        <canvas id="starCanvas" role="img" aria-label="Star map showing real bright stars"></canvas>
+        <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+      </div>
+    </section>
+
+    <aside class="info-panel" aria-labelledby="infoHeading">
+      <h2 id="infoHeading">Star details</h2>
+      <div id="infoContent" class="info-card">
+        <p>Select or search for a star to see its properties.</p>
+        <ul class="fact-list hidden" aria-live="polite">
+          <li><span class="fact-label">Name</span><span id="infoName"></span></li>
+          <li><span class="fact-label">Constellation</span><span id="infoConstellation"></span></li>
+          <li><span class="fact-label">Right ascension</span><span id="infoRA"></span></li>
+          <li><span class="fact-label">Declination</span><span id="infoDec"></span></li>
+          <li><span class="fact-label">Apparent magnitude</span><span id="infoMag"></span></li>
+          <li><span class="fact-label">Distance</span><span id="infoDistance"></span></li>
+          <li><span class="fact-label">Spectral type</span><span id="infoSpectral"></span></li>
+          <li class="alternate-row hidden"><span class="fact-label">Other names</span><span id="infoOther"></span></li>
+        </ul>
+      </div>
+
+      <section class="instructions">
+        <h3>How to navigate</h3>
+        <ul>
+          <li>Drag the map to pan across right ascension and declination.</li>
+          <li>Use the mouse wheel or trackpad pinch to zoom in and out.</li>
+          <li>Hover over a star to see its name and brightness.</li>
+          <li>Click a star or use the search to focus on it.</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>Compiled from published stellar catalogs: values represent real positions, magnitudes, and distances.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
